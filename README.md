@@ -363,19 +363,12 @@ branch, **sign your commits** (the CI signature/DCO check enforces this), and
 open a pull request. At least two reviewer approvals are required; mention
 **@JeremiahChurch** and **@sasha** for roadmap-affecting changes.
 
-## Security & Bug Bounty
+## Security
 
-We take security seriously. If you discover a security vulnerability, please:
-
-1. **Do not** open a public issue.
-2. **Email** us at security@commacompliance.com.
-3. **Include** detailed steps to reproduce - but **never** real message
-   contents, addresses, or tokens.
-4. **Wait** for our response before public disclosure.
-
-**Bug Bounty Program**: report vulnerabilities responsibly and earn rewards. The
-minimum bounty is **$25** for valid submissions. See [SECURITY.md](SECURITY.md)
-for the full policy and supported-versions note.
+Report security issues privately to security@commacompliance.com, never in a public issue,
+and never include real message contents, addresses or tokens. See
+[SECURITY.md](SECURITY.md) for what to send and what we do not treat as a
+security report.
 
 ## Support
 

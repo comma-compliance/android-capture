@@ -62,7 +62,7 @@ out of scope for now with a known follow-up.
 |---|---|---|
 | Project `LICENSE` | **OK** | Apache-2.0; see [LICENSE](../LICENSE) and [NOTICE](../NOTICE). |
 | Contributor guide | **OK** | [CONTRIBUTING.md](../CONTRIBUTING.md): fork -> signed-commit feature branch -> PR, two-reviewer approval, rebase-clean history. |
-| Security policy | **OK** | [SECURITY.md](../SECURITY.md): private disclosure to security@commacompliance.com, coordinated disclosure, $25 minimum bounty, latest-release support. |
+| Security policy | **OK** | [SECURITY.md](../SECURITY.md): private disclosure to security@commacompliance.com, the shared security policy, no bounty for open-source reports, latest-release support. |
 | GitHub templates | **OK** | `.github/ISSUE_TEMPLATE/` (bug report, feature request) and `PULL_REQUEST_TEMPLATE.md`, all reminding contributors never to paste message contents or tokens. |
 | Dependency attribution | **OK** | [third-party-notices.md](third-party-notices.md) covers every dependency incl. SQLCipher (BSD-3-Clause) and the Play Integrity ToS. |
 

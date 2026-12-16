@@ -1,35 +1,31 @@
-# Security Policy
+# Security policy
 
-We take the security of the Comma Compliance Messages Archiver seriously. This
-app handles people's private messages, so responsible disclosure matters.
+Report security issues privately to **security@commacompliance.com**. Do not open a public issue. Do not email support@ or individual staff; reports sent there are not reviewed.
 
-## Reporting a Vulnerability
+Before you report, read our [security policy](https://commacompliance.com/security-data-protection#contact-and-security-reporting). It covers scope, testing rules, payment and replies.
 
-If you discover a security vulnerability, please:
+## What to send
 
-1. **Do not** open a public issue, pull request, or discussion.
-2. **Email** us at **security@commacompliance.com**.
-3. **Include** detailed, reproducible steps - what you did, what you expected,
-   and what actually happened. A proof-of-concept or minimal repro is ideal.
-4. **Wait** for our response before any public disclosure. We practice
-   coordinated disclosure and will work with you on a timeline.
+- Test the latest release of this repository.
+- Include a reproduction you ran yourself against that release. Results from a model, a scenario harness or a reading of the code alone are not accepted.
+- Never include real message contents, phone numbers, contacts, tokens or keys. Use synthetic data, or describe the kind of data instead.
 
-**Please never include real message contents, recipient addresses, bearer
-tokens, enrollment tokens, or other private data in a report.** Redact or
-synthesize anything sensitive; describe the class of data instead.
+## Bounties
 
-## Bug Bounty Program
+We want security reports on this repository, but reports on our open-source repositories are not paid. Bounties cover our hosted app only.
 
-We reward responsibly disclosed, valid security findings. The **minimum bounty
-is $25** for valid submissions; the actual amount scales with severity and
-impact. Report responsibly via the email above to be eligible.
+## Not security reports
 
-## Supported Versions
+Open an issue or a pull request on this repository instead for:
 
-Only the **latest released version** receives security updates. Please reproduce
-and report against the most recent release before filing.
+- Bugs that lose, duplicate or mislabel messages but expose nothing to anyone.
+- Places where the README and the code disagree.
+- Problems that only happen when a self-hoster skips a setup step the README documents, such as unset environment variables, published ports or missing keys.
 
-| Version        | Supported          |
-| -------------- | ------------------ |
-| Latest release | :white_check_mark: |
-| Older releases | :x:                |
+## Replies
+
+We reply only to accepted reports. If you have not heard from us within 14 days, we did not accept the report.
+
+## Supported versions
+
+Only the latest release receives security fixes.
